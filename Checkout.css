@@ -1,0 +1,174 @@
+.checkout-page {
+  padding: 2rem 0;
+  min-height: 70vh;
+}
+
+.checkout-page h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.checkout-summary,
+.payment-section {
+  background-color: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.checkout-summary h2,
+.payment-section h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.order-items {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #5b9fd8;
+}
+
+.amount {
+  color: #5b9fd8;
+}
+
+.bank-details {
+  background-color: #f5f5f5;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #333333;
+}
+
+.value {
+  color: #5b9fd8;
+  font-weight: 600;
+}
+
+.payment-method {
+  margin-bottom: 1.5rem;
+}
+
+.payment-method label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 0.5rem;
+}
+
+.payment-method input {
+  cursor: pointer;
+}
+
+.receipt-upload {
+  margin-bottom: 1.5rem;
+}
+
+.receipt-upload h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.receipt-upload input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px dashed #5b9fd8;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #f5f5f5;
+}
+
+.preview {
+  margin-top: 1rem;
+  max-height: 200px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.preview img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #5b9fd8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Cairo', sans-serif;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background-color: #4a8bc2;
+}
+
+.btn-submit:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background-color: #ff6b6b;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-summary {
+    order: 2;
+  }
+
+  .payment-section {
+    order: 1;
+  }
+}
